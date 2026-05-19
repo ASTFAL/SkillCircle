@@ -1,0 +1,242 @@
+Create a modern, production-ready web platform called SkillCircle where people can list skills they can teach and connect with nearby people who want to learn those skills.
+
+The platform should feel like a mix of LinkedIn, Meetup, and Airbnb Experiences — but focused on local peer-to-peer learning.
+
+Core idea:
+
+Users create profiles with skills they can teach.
+Other users search for skills they want to learn.
+The platform matches people based on location, interests, availability, and experience level.
+Users can chat, schedule sessions, leave reviews, and build local learning communities.
+
+Target audience:
+
+Students
+Freelancers
+Hobbyists
+Professionals
+Creators
+People wanting to learn locally instead of through expensive courses
+
+Build this as a full-stack web application with a clean, modern UI and scalable architecture.
+
+TECH STACK
+
+Frontend:
+
+Next.js 15
+React
+TypeScript
+Tailwind CSS
+Framer Motion
+Shadcn UI
+
+Backend:
+
+Node.js
+Express or Next.js API routes
+PostgreSQL
+Prisma ORM
+
+Authentication:
+
+Clerk or Auth.js
+Email + Google login
+
+Realtime:
+
+Socket.io or Pusher for messaging
+
+Maps & Location:
+
+Google Maps API or Mapbox
+Geolocation-based matching
+
+Deployment:
+
+Vercel for frontend
+Railway/Supabase/Render for backend + DB
+MAIN FEATURES
+User Authentication
+Sign up / Login
+Google OAuth
+Forgot password
+User onboarding flow
+User Profile
+Each user should have:
+Name
+Profile photo
+Bio
+Location
+Skills they can teach
+Skills they want to learn
+Experience level
+Languages spoken
+Availability calendar
+Social links
+Ratings and reviews
+Skill Listings
+Users can create listings like:
+“I can teach Guitar”
+“Learn Python Basics”
+“UI/UX Mentorship”
+“Spoken English Practice”
+
+Each listing should include:
+
+Skill title
+Category
+Description
+Beginner/intermediate/advanced
+Free or paid
+Online or offline
+Max learners
+Session duration
+Tags
+Smart Matching System
+Create recommendation logic based on:
+Distance/location
+Shared interests
+Skill compatibility
+User ratings
+Availability overlap
+Learning goals
+Search & Discovery
+Search bar
+Skill categories
+Nearby people map
+Filters:
+distance
+free/paid
+online/offline
+rating
+skill level
+Messaging System
+Real-time chat
+Typing indicators
+Image/file sharing
+Session requests
+Booking & Scheduling
+Calendar integration
+Session booking
+Accept/reject requests
+Reminders
+Time-slot management
+Reviews & Reputation
+Star ratings
+Written reviews
+Verified session badges
+Trust score
+Community Features
+Local learning groups
+Events/workshops
+Discussion boards
+Skill challenges
+Admin Dashboard
+User management
+Reports/moderation
+Analytics
+Fraud/spam detection
+DESIGN REQUIREMENTS
+
+Design style:
+
+Minimal
+Modern
+Social-network feel
+Soft shadows
+Rounded cards
+Smooth animations
+Mobile-first
+Accessible UI
+
+Pages required:
+
+Landing page
+Explore skills page
+User profile page
+Skill detail page
+Chat page
+Dashboard
+Settings
+Admin panel
+
+Landing page sections:
+
+Hero section
+Featured skills
+Nearby mentors
+Testimonials
+How it works
+CTA section
+
+Color palette:
+
+Clean white background
+Primary gradient: blue → purple
+Modern typography
+Glassmorphism accents
+ADVANCED FEATURES
+
+Optional advanced ideas:
+
+AI skill recommendations
+AI-generated learning paths
+Video call integration
+Skill verification badges
+Gamification system
+XP points and streaks
+Multi-language support
+Push notifications
+Mobile app support
+DATABASE MODELS
+
+Design scalable Prisma schemas for:
+
+Users
+Skills
+Listings
+Messages
+Reviews
+Sessions
+Bookings
+Notifications
+Groups
+Events
+OUTPUT REQUIREMENTS
+
+Generate:
+
+Complete project architecture
+Folder structure
+Database schema
+API routes
+UI components
+Responsive pages
+Authentication flow
+Matching algorithm logic
+Realtime chat architecture
+Deployment guide
+Environment variables
+Security best practices
+SEO optimization
+Performance optimization
+Scalable production-ready code
+
+The code should be clean, modular, reusable, and production-ready.
+
+Also include:
+
+Elegant animations
+Error handling
+Loading states
+Empty states
+Form validation
+Toast notifications
+Dark mode support
+Accessibility support
+Rate limiting
+API protection
+Secure backend practices
+
+The final product should feel like a real startup-ready SaaS platform for local skill-sharing and community learning.
